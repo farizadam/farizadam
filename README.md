@@ -4,7 +4,7 @@
 
 ### Software Engineering Student | Enterprise Systems & Real-Time AI | Secure Architecture
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-farizadam.vercel.app-1a1a2e?style=for-the-badge&logo=vercel&logoColor=white)](https://farizadam.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/fariz.app-1a1a2e?style=for-the-badge&logo=vercel&logoColor=white)](https://fariz.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/adamfariz-3bba3b2a9)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adam.fariz@um5r.ac.ma)
 
