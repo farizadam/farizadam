@@ -1,24 +1,24 @@
 # 👋 Hi, I'm Fariz Adam
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Software+Engineering+Student;Full-Stack+Developer;Enterprise+Systems+%26+Backend+Architecture;AI-Powered+Applications;Building+Scalable+Software+That+Matters](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=23\&duration=3000\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=750\&lines=Software+Engineering+Student;Full-Stack+Developer;Enterprise+Systems+%26+Backend+Architecture;AI-Powered+Applications;Building+Scalable+Software+That+Matters)" alt="Typing SVG" />
-\</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Software+Engineering+Student;Full-Stack+Developer;Enterprise+Systems+%26+Backend+Architecture;AI-Powered+Applications;Building+Scalable+Software+That+Matters" alt="Typing SVG" />
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://fariz.app/](https://fariz.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://linkedin.com/in/adamfariz-3bba3b2a9](https://linkedin.com/in/adamfariz-3bba3b2a9)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:adam.fariz\@um5r.ac.ma">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://fariz.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-0F172A?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/adamfariz-3bba3b2a9">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:adam.fariz@um5r.ac.ma">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=farizadam&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=farizadam\&style=flat-square\&color=0EA5E9\&label=PROFILE+VIEWS)" alt="Profile views" />
-\</p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=farizadam&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
 
 ---
 
@@ -43,27 +43,27 @@ My work goes beyond building interfaces. I enjoy understanding how systems behav
 
 ### Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=ts,js,python,php,c,cpp,java&theme=dark](https://skillicons.dev/icons?i=ts,js,python,php,c,cpp,java\&theme=dark)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,python,php,c,cpp,java&theme=dark" />
+</p>
 
 ### Frontend & Mobile
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css,reactnative,expo&theme=dark](https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css,reactnative,expo\&theme=dark)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,html,css,reactnative,expo&theme=dark" />
+</p>
 
 ### Backend & AI
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask,prisma&theme=dark](https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask,prisma\&theme=dark)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,flask,prisma&theme=dark" />
+</p>
 
 ### Databases & Infrastructure
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,docker,git,github,linux,vercel,aws&theme=dark](https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,docker,git,github,linux,vercel,aws\&theme=dark)" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,docker,git,github,linux,vercel,aws&theme=dark" />
+</p>
 
 ### Security & Engineering
 
@@ -73,9 +73,9 @@ My work goes beyond building interfaces. I enjoy understanding how systems behav
 
 ## `03` — Featured Projects
 
-\<p align="center">
-&#x20; \<i>Building production-oriented applications, enterprise platforms, and intelligent software systems.\</i>
-\</p>
+<p align="center">
+  <i>Building production-oriented applications, enterprise platforms, and intelligent software systems.</i>
+</p>
 
 ### 🏢 Hssabati ERP
 
@@ -96,9 +96,9 @@ A full-stack enterprise ERP platform integrating business operations across sale
 
 **Live Multi-Vendor B2B/B2C Commerce Platform**
 
-\<a href="[https://atlasmarketplace.ma/](https://atlasmarketplace.ma/)">
-&#x20; \<img src="[https://img.shields.io/badge/LIVE_WEBSITE-atlasmarketplace.ma-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/LIVE_WEBSITE-atlasmarketplace.ma-16A34A?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />
-\</a>
+<a href="https://atlasmarketplace.ma/">
+  <img src="https://img.shields.io/badge/LIVE_WEBSITE-atlasmarketplace.ma-16A34A?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 
 A live commerce platform serving businesses, schools, resellers, and individual buyers, with integrated wholesale purchasing, vendor management, order processing, and logistics workflows.
 
@@ -149,20 +149,20 @@ A monorepo-based mobile ride-sharing application connecting passengers and drive
 
 ## `04` — GitHub Analytics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats-fast.vercel.app/api?username=farizadam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true](https://github-readme-stats-fast.vercel.app/api?username=farizadam\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=true)" alt="GitHub Statistics" />
-&#x20; \<img height="165" src="[https://github-readme-stats-fast.vercel.app/api/top-langs/?username=farizadam&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=farizadam\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Languages" />
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=farizadam&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Statistics" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=farizadam&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most Used Languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=farizadam&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=farizadam\&theme=tokyo-night\&hide_border=true\&area=true)" alt="Contribution Activity Graph" />
-\</p>
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=farizadam&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
+</p>
 
 ## `05` — Contribution Journey
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/farizadam/farizadam/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/farizadam/farizadam/output/github-contribution-grid-snake-dark.svg)" alt="Animated GitHub contribution snake" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/farizadam/farizadam/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution snake" width="100%" />
+</p>
 
 ---
 
@@ -170,10 +170,20 @@ A monorepo-based mobile ride-sharing application connecting passengers and drive
 
 I'm always interested in discussing software engineering, backend architecture, enterprise applications, AI integration, and interesting technical challenges.
 
-\<p align="center">   \<a href="[https://fariz.app/](https://fariz.app/)">     \<img src="[https://img.shields.io/badge/Website-fariz.app-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-fariz.app-0F172A?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />   \</a>   \<a href="[https://linkedin.com/in/adamfariz-3bba3b2a9](https://linkedin.com/in/adamfariz-3bba3b2a9)">     \<img src="[https://img.shields.io/badge/LinkedIn-Fariz_Adam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Fariz_Adam-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:adam.fariz\@um5r.ac.ma">     \<img src="[https://img.shields.io/badge/Email-Let](https://img.shields.io/badge/Email-Let)'s_Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" />   \</a> \</p>
+<p align="center">
+  <a href="https://fariz.app/">
+    <img src="https://img.shields.io/badge/Website-fariz.app-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  <a href="https://linkedin.com/in/adamfariz-3bba3b2a9">
+    <img src="https://img.shields.io/badge/LinkedIn-Fariz_Adam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:adam.fariz@um5r.ac.ma">
+    <img src="https://img.shields.io/badge/Email-Let%27s_Talk-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
 
-\<p align="center">   \<i>"Great software isn't just built to work. It's engineered to last."\</i> \</p>
+<p align="center">   <i>"Great software isn't just built to work. It's engineered to last."</i> </p>
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:38BDF8\&height=120\&section=footer)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=120&section=footer" width="100%" />
+</p>
