@@ -155,7 +155,7 @@ A monorepo-based mobile ride-sharing application connecting passengers and drive
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=farizadam&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
+ <img width="95%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=farizadam&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
 </p>
 
 ## `05` — Contribution Journey
