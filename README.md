@@ -28,14 +28,14 @@
 
 I'm a **Software Engineering Student and Full-Stack Developer** focused on designing and building reliable, scalable software systems.
 
-I hold a Bachelor's degree in Applied Computer Science from **Mohammed V University**, and I'm currently pursuing a State Engineer degree in **Software Engineering and Information Systems Integration (ILISI)** at FSTM.
+I hold a Bachelor's Degree (Licence) in Applied Computer Science from **Mohammed V University**, and I'm currently pursuing a **Master of Engineering (Cycle Ingénieur)** in **Software Engineering and Information Systems Integration (ILISI)** at the Faculty of Science and Technology of Mohammedia (FSTM), Morocco.
 
 My work goes beyond building interfaces. I enjoy understanding how systems behave under real-world conditions: how data flows, how transactions stay consistent, how permissions are enforced, and how applications scale.
 
 | | |
 |---|---|
-| 🎓 **Education** | State Engineer Cycle — Software Engineering & IS Integration, FSTM |
-| 💻 **Background** | B.S. Applied Computer Science, Mohammed V University (2026) |
+| 🎓 **Education** | Master of Engineering (Cycle Ingénieur) — Software Engineering & Information Systems Integration, FSTM |
+| 💻 **Background** | Bachelor's Degree (Licence) in Applied Computer Science, Mohammed V University (2026) |
 | ⚙️ **Interests** | Backend Engineering · Enterprise Architecture · AI Integration · Distributed Systems |
 | 🔐 **Engineering Focus** | RBAC · API Security · Transaction Integrity · Workflow Automation |
 | 🌍 **Open Source** | Contributor to [MDN Web Docs](https://developer.mozilla.org/) |
