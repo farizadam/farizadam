@@ -94,85 +94,64 @@ My work goes beyond building interfaces. I enjoy understanding how systems behav
 
 ## 🚀 Featured Projects
 
-<p align="center"><i>Production-oriented applications, enterprise platforms, and intelligent software systems.</i></p>
+*Production-oriented applications, enterprise platforms, and intelligent software systems.*
 
-### 🏢 Hssabati ERP
-**Enterprise Resource Planning Platform** &nbsp;·&nbsp; `Private Repository` &nbsp;·&nbsp; `Internship Project`
+| Project | Overview | Stack |
+|:--|:--|:--|
+| **🏢 Hssabati ERP**<br/>Enterprise Resource Planning Platform<br/>`Private Repository` `Internship Project` | A full-stack enterprise ERP platform integrating business operations across sales, procurement, inventory, treasury, budgeting, and human resources. | `Next.js` `TypeScript` `PostgreSQL` `Sequelize` `Clerk` |
+| **🌐 [Atlas Marketplace](https://atlasmarketplace.ma/)**<br/>Live Multi-Vendor B2B/B2C Commerce Platform<br/>![Live](https://img.shields.io/badge/LIVE-atlasmarketplace.ma-16A34A?style=flat-square&logo=googlechrome&logoColor=white) | A live commerce platform serving businesses, schools, resellers, and individual buyers, with integrated wholesale purchasing, vendor management, order processing, and logistics workflows. | `Next.js` `TypeScript` `PostgreSQL` `RBAC` |
+| **🤖 [Resume AI](https://github.com/farizadam/resume-ai)**<br/>AI-Powered Resume Builder & Mock Interview Platform | An AI-driven career platform combining intelligent resume creation, interactive interview simulations, and professional document generation. | `Next.js` `Express.js` `Groq API` `MongoDB` `Tailwind CSS` |
+| **🚘 [Airport Carpooling (CovoitAir)](https://github.com/farizadam/airport)**<br/>Airport Transfers & Mobile Ride-Sharing Platform | A monorepo-based mobile ride-sharing application connecting passengers and drivers through airport transfer booking, route integration, and real-time trip monitoring. | `React Native` `Expo` `Node.js` `Express.js` `MongoDB` `Stripe Connect` `Twilio` |
 
-A full-stack enterprise ERP platform integrating business operations across sales, procurement, inventory, treasury, budgeting, and human resources.
+<details>
+<summary><b>🏢 Hssabati ERP</b> — what I built</summary>
+<br/>
 
 - Architected a modular ERP ecosystem spanning **70+ REST API endpoints** and **30+ data models**.
 - Engineered quote-to-invoice workflows with transactional stock reservation, client credit-limit validation, and automated PDF document generation.
 - Implemented granular role-based access control (RBAC) and business-critical workflow authorization.
 - Developed executive financial dashboards and an AI-assisted recruitment pipeline featuring CV parsing and candidate scoring.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Sequelize](https://img.shields.io/badge/Sequelize-52B0E7?style=flat-square&logo=sequelize&logoColor=white)
-![Clerk](https://img.shields.io/badge/Clerk-6C47FF?style=flat-square&logo=clerk&logoColor=white)
+</details>
 
+<details>
+<summary><b>🌐 Atlas Marketplace</b> — what I built</summary>
 <br/>
-
-### 🌐 Atlas Marketplace
-**Live Multi-Vendor B2B/B2C Commerce Platform** &nbsp;
-[![Live](https://img.shields.io/badge/LIVE-atlasmarketplace.ma-16A34A?style=flat-square&logo=googlechrome&logoColor=white)](https://atlasmarketplace.ma/)
-
-A live commerce platform serving businesses, schools, resellers, and individual buyers, with integrated wholesale purchasing, vendor management, order processing, and logistics workflows.
 
 - Strengthened authorization boundaries across protected endpoints, addressing access-control gaps in multi-role environments.
 - Rebuilt the B2B storefront with configurable wholesale pricing tiers and automated PDF generation for commercial invoices and purchase orders.
 - Engineered order-processing workflows and multi-warehouse fulfillment.
 - Integrated courier dispatch workflows to streamline end-to-end vendor logistics.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![RBAC](https://img.shields.io/badge/RBAC-0F172A?style=flat-square&logo=authelia&logoColor=white)
+🔗 [Visit Live Platform →](https://atlasmarketplace.ma/)
 
-🔗 **[Visit the live platform →](https://atlasmarketplace.ma/)**
+</details>
 
+<details>
+<summary><b>🤖 Resume AI</b> — what I built</summary>
 <br/>
-
-### 🤖 Resume AI
-**AI-Powered Resume Builder & Mock Interview Platform**
-
-An AI-driven career platform combining intelligent resume creation, interactive interview simulations, and professional document generation.
 
 - Engineered low-latency LLM response streaming using the Groq API.
 - Developed stateful mock interview sessions with contextual conversation handling.
 - Implemented AI-assisted resume generation and feedback workflows.
 - Built server-side PDF export for professionally formatted resumes.
 
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq_API-F55036?style=flat-square&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+🔗 [View Repository →](https://github.com/farizadam/resume-ai)
 
-🔗 **[View repository →](https://github.com/farizadam/resume-ai)**
+</details>
 
+<details>
+<summary><b>🚘 Airport Carpooling (CovoitAir)</b> — what I built</summary>
 <br/>
-
-### 🚘 Airport Carpooling (CovoitAir)
-**Airport Transfers & Mobile Ride-Sharing Platform**
-
-A monorepo-based mobile ride-sharing application connecting passengers and drivers through airport transfer booking, route integration, and real-time trip monitoring.
 
 - Architected a cross-platform mobile application with ride matching and trip lifecycle management.
 - Integrated Stripe Connect for driver payouts and marketplace payment processing.
 - Implemented idempotent payment webhooks and background payout reconciliation to improve financial consistency.
 - Integrated Twilio OTP verification for secure phone-based authentication.
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Stripe Connect](https://img.shields.io/badge/Stripe_Connect-635BFF?style=flat-square&logo=stripe&logoColor=white)
-![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
+🔗 [View Repository →](https://github.com/farizadam/airport)
 
-🔗 **[View repository →](https://github.com/farizadam/airport)**
+</details>
 
 ---
 
